@@ -1,4 +1,4 @@
-# NextLevr-Data-Analysis-Internship
+# NexLevr-Data-Analysis-Internship
 
 ## Overview
 
@@ -76,6 +76,6 @@ The repository contains separate folders for each internship level and its corre
 
 ## Acknowledgement
 
-This portfolio documents my practical learning and project work completed as part of the NextLevr Data Analytics Internship.
+This portfolio documents my practical learning and project work completed as part of the NexLevr Data Analytics Internship.
 
 All projects are presented for educational and portfolio purposes.
